@@ -30,11 +30,15 @@ I am a second-year (second-semester) Computer Science student at the University 
 * **Tech Stack:** Flutter & Backend deployed on Render
   
 #### 💒 I analyzes rice diseases
+
 Tech Stack :  Flutter for frontend    django  for backend  Library lanchain  langgrap  python for deeplearning
+
 Description: This project can analyze rice leaf disease and provide methods for treating and protecting rice crops. This project aims to help farmers reduce costs.
 
-Ecommer-mobile app 
+#### Ecommer-mobile app 
+
 Tech Stack  :  Flutter for frontend    django  and  Library lanchain  langgrap  for backend ai assistant and   Laravel backend for mobile app
+
 Description : This project features an interactive admin dashboard that allows users to add and update products without changing the code. These products are then dynamically displayed on                a mobile application. To streamline order management, the system automatically sends real-time order notifications directly to Telegram, keeping the admin instantly updated                 on customer purchases.
 
 ---
