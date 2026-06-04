@@ -28,22 +28,26 @@ I am a second-year (second-semester) Computer Science student at the University 
 #### 💒 Kut Cumnange Dei (គត់ចំណងដៃ)
 * **Description:** A mobile application designed for managing wedding gift records, financial tracking, and seamless PDF report exports.
 * **Tech Stack:** Flutter & Backend deployed on Render
+  
 #### 💒 I analyzes rice diseases
 Tech Stack :  Flutter for frontend    django  for backend  Library lanchain  langgrap  python for deeplearning
 Description: This project can analyze rice leaf disease and provide methods for treating and protecting rice crops. This project aims to help farmers reduce costs.
 
+Ecommer-mobile app 
+Tech Stack  :  Flutter for frontend    django  and  Library lanchain  langgrap  for backend ai assistant and   Laravel backend for mobile app
+Description : This project features an interactive admin dashboard that allows users to add and update products without changing the code. These products are then dynamically displayed on                a mobile application. To streamline order management, the system automatically sends real-time order notifications directly to Telegram, keeping the admin instantly updated                 on customer purchases.
 
 ---
 
 ### 📊 GitHub Stats
 
-![Ravin's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ravinry152&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ravinry152&layout=compact&theme=radical)
+![Ravin's GitHub Stats](https://github.com/ravinry152-ship-it?tab=repositories)
+![Top Langs](https://github.com/ravinry152-ship-it?tab=repositories)
 
 ---
 
 ### 🤝 Connect with Me
-* 💼 **LinkedIn:** [linkedin.com/in/your-username](https://linkedin.com) *(Don't forget to replace with your actual LinkedIn link)*
+* 💼 **LinkedIn:** [linkedin.com/in/your-username](https://www.linkedin.com/in/ry-ravin-3b4471359/) 
 * 📧 **Email:** `ryravin25@example.com`
 
 "The best way to predict the future is to invent it." 🚀
